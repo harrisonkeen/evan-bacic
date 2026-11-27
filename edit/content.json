@@ -1,0 +1,506 @@
+{
+  "version": 1,
+  "slots": {
+    "photo-1": {
+      "src": "assets/photos/glasses-suit.webp",
+      "srcset": [
+        [
+          "assets/photos/glasses-suit-400.webp",
+          400
+        ],
+        [
+          "assets/photos/glasses-suit-800.webp",
+          800
+        ],
+        [
+          "assets/photos/glasses-suit.webp",
+          1000
+        ]
+      ],
+      "width": 1000,
+      "height": 1361,
+      "alt": "Smiling headshot in glasses, suit and tie",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-2": {
+      "src": "assets/photos/pinstripe.webp",
+      "srcset": [
+        [
+          "assets/photos/pinstripe-400.webp",
+          400
+        ],
+        [
+          "assets/photos/pinstripe-800.webp",
+          800
+        ],
+        [
+          "assets/photos/pinstripe.webp",
+          1000
+        ]
+      ],
+      "width": 1000,
+      "height": 1176,
+      "alt": "Portrait in a pinstripe suit and paisley tie",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-3": {
+      "src": "assets/photos/charcoal-suit.webp",
+      "srcset": [
+        [
+          "assets/photos/charcoal-suit-400.webp",
+          400
+        ],
+        [
+          "assets/photos/charcoal-suit-800.webp",
+          800
+        ],
+        [
+          "assets/photos/charcoal-suit.webp",
+          1000
+        ]
+      ],
+      "width": 1000,
+      "height": 1371,
+      "alt": "Three-quarter shot in a charcoal suit, hands in pockets",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-4": {
+      "src": "assets/photos/grey-blazer.webp",
+      "srcset": [
+        [
+          "assets/photos/grey-blazer-400.webp",
+          400
+        ],
+        [
+          "assets/photos/grey-blazer-800.webp",
+          800
+        ],
+        [
+          "assets/photos/grey-blazer.webp",
+          960
+        ]
+      ],
+      "width": 960,
+      "height": 1440,
+      "alt": "Headshot in a grey blazer on teal",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-5": {
+      "src": "assets/photos/black-suit-cuff.webp",
+      "srcset": [
+        [
+          "assets/photos/black-suit-cuff-400.webp",
+          400
+        ],
+        [
+          "assets/photos/black-suit-cuff-800.webp",
+          800
+        ],
+        [
+          "assets/photos/black-suit-cuff.webp",
+          1000
+        ]
+      ],
+      "width": 1000,
+      "height": 1402,
+      "alt": "Black suit, adjusting a cuff",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-6": {
+      "src": "assets/photos/curls-smile.webp",
+      "srcset": [
+        [
+          "assets/photos/curls-smile-400.webp",
+          400
+        ],
+        [
+          "assets/photos/curls-smile-800.webp",
+          800
+        ],
+        [
+          "assets/photos/curls-smile.webp",
+          980
+        ]
+      ],
+      "width": 980,
+      "height": 1440,
+      "alt": "Smiling headshot with curls, brown tee",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-7": {
+      "src": "assets/photos/floral-shirt.webp",
+      "srcset": [
+        [
+          "assets/photos/floral-shirt-400.webp",
+          400
+        ],
+        [
+          "assets/photos/floral-shirt-800.webp",
+          800
+        ],
+        [
+          "assets/photos/floral-shirt.webp",
+          1000
+        ]
+      ],
+      "width": 1000,
+      "height": 1250,
+      "alt": "Floral shirt in front of red flowers",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-8": {
+      "src": "assets/photos/olive-tee.webp",
+      "srcset": [
+        [
+          "assets/photos/olive-tee-400.webp",
+          400
+        ],
+        [
+          "assets/photos/olive-tee-800.webp",
+          800
+        ],
+        [
+          "assets/photos/olive-tee.webp",
+          1000
+        ]
+      ],
+      "width": 1000,
+      "height": 1419,
+      "alt": "Smiling headshot in an olive tee on dusty rose",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-9": {
+      "src": "assets/photos/blue-polo.webp",
+      "srcset": [
+        [
+          "assets/photos/blue-polo-400.webp",
+          400
+        ],
+        [
+          "assets/photos/blue-polo-800.webp",
+          800
+        ],
+        [
+          "assets/photos/blue-polo.webp",
+          1000
+        ]
+      ],
+      "width": 1000,
+      "height": 1250,
+      "alt": "Arms crossed in a blue polo",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-10": {
+      "src": "assets/photos/curls-navy.webp",
+      "srcset": [
+        [
+          "assets/photos/curls-navy-400.webp",
+          400
+        ],
+        [
+          "assets/photos/curls-navy.webp",
+          643
+        ]
+      ],
+      "width": 643,
+      "height": 972,
+      "alt": "Smiling headshot with curls on deep red",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-11": {
+      "src": "assets/photos/black-tank.webp",
+      "srcset": [
+        [
+          "assets/photos/black-tank-400.webp",
+          400
+        ],
+        [
+          "assets/photos/black-tank-800.webp",
+          800
+        ],
+        [
+          "assets/photos/black-tank.webp",
+          993
+        ]
+      ],
+      "width": 993,
+      "height": 1440,
+      "alt": "Black tank top by a window",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-12": {
+      "src": "assets/photos/lakeside.webp",
+      "srcset": [
+        [
+          "assets/photos/lakeside-400.webp",
+          400
+        ],
+        [
+          "assets/photos/lakeside.webp",
+          844
+        ]
+      ],
+      "width": 844,
+      "height": 1500,
+      "alt": "Shirtless by the lake",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "reel-demo": {
+      "src": "assets/video/EvanBacic_DEMO.mp4",
+      "srcset": [],
+      "poster": {
+        "src": "assets/video/demo-poster.jpg",
+        "srcset": []
+      },
+      "duration": 237,
+      "captions": {},
+      "link": null
+    }
+  },
+  "credits": [
+    {
+      "heading": "Vertical drama",
+      "rows": [
+        {
+          "title": "The Island Club",
+          "role": "Lead",
+          "detail": "Dir. Sid Zanforlin"
+        },
+        {
+          "title": "Mafia’s Tender Torture",
+          "role": "Lead",
+          "detail": "Dir. Dom Cutrupi"
+        },
+        {
+          "title": "Mafia’s Love Left Me No Way Out",
+          "role": "Lead",
+          "detail": "Dir. Dom Cutrupi"
+        },
+        {
+          "title": "Desires in Fire",
+          "role": "Lead",
+          "detail": "Dir. Shu Zhu"
+        },
+        {
+          "title": "Forbidden Fragrance",
+          "role": "Lead",
+          "detail": "Dir. Ofir Lobel"
+        },
+        {
+          "title": "An Heir Between Us",
+          "role": "Lead",
+          "detail": "Dir. Vivian Ip"
+        },
+        {
+          "title": "Mafia’s Forbidden Catch",
+          "role": "Lead",
+          "detail": "Dir. Julia Ponce Diaz"
+        },
+        {
+          "title": "Crashing Into My Magnate Ex",
+          "role": "Lead",
+          "detail": "Dir. Dom Cutrupi"
+        },
+        {
+          "title": "Revenge of the Wedding Planner",
+          "role": "Lead",
+          "detail": "Dir. Antonio Cordero"
+        },
+        {
+          "title": "My Contract Lover",
+          "role": "Lead",
+          "detail": "Dir. Annie Liu"
+        },
+        {
+          "title": "Flash Marriage with the Secret Heiress",
+          "role": "Lead",
+          "detail": "Dir. Amy Yao"
+        },
+        {
+          "title": "Victorian Heiress Survival Guide",
+          "role": "Lead",
+          "detail": "Dir. Sonja Choi"
+        },
+        {
+          "title": "Doormat No More",
+          "role": "Lead",
+          "detail": "Dir. Shu Zhu"
+        },
+        {
+          "title": "One Last Temptation Before I Say I Do",
+          "role": "Lead",
+          "detail": "Dir. Brianne Norde Steward"
+        },
+        {
+          "title": "Love Visa",
+          "role": "Lead",
+          "detail": "Dir. Dom Cutrupi"
+        },
+        {
+          "title": "After I Gave Lost Billionaire Mouth-to-Mouth",
+          "role": "Lead",
+          "detail": "Dir. Hugh Hua"
+        },
+        {
+          "title": "100 Goodbyes, Never Turning Back",
+          "role": "Lead",
+          "detail": "Dir. Leomax He"
+        },
+        {
+          "title": "Destined to Rise: The Day I Fought for Love",
+          "role": "Lead",
+          "detail": "Dir. Dom Cutrupi"
+        },
+        {
+          "title": "Fake Married to My Baby’s Daddy",
+          "role": "Lead",
+          "detail": "Dir. Dom Cutrupi"
+        },
+        {
+          "title": "This Time I Choose Myself",
+          "role": "Lead",
+          "detail": "Dir. Samantha MacAdam"
+        },
+        {
+          "title": "Trapped Into Your Toxic Love",
+          "role": "Lead",
+          "detail": "Dir. Dom Cutrupi"
+        },
+        {
+          "title": "Married My Twin Sister’s Rich Fiancé",
+          "role": "Lead",
+          "detail": "Dir. Leomax He"
+        },
+        {
+          "title": "The Oscar Winner Is My Ex",
+          "role": "Lead",
+          "detail": "Dir. Sonja Choi"
+        },
+        {
+          "title": "The Secretary’s Secret",
+          "role": "Lead",
+          "detail": "Dir. Eric Zhang"
+        },
+        {
+          "title": "She Is Not Your Wife: Love Actually All Around",
+          "role": "Lead",
+          "detail": "Dir. Sonja Choi"
+        },
+        {
+          "title": "The Office Pushover Is the Real Heiress",
+          "role": "Lead",
+          "detail": "Dir. Amy Yao"
+        },
+        {
+          "title": "My Poor Ex-Wife",
+          "role": "Lead",
+          "detail": "Dir. Dom Cutrupi"
+        },
+        {
+          "title": "Angel Girl and Her Demon Knight",
+          "role": "Lead",
+          "detail": "Dir. Eric Zhang"
+        },
+        {
+          "title": "Kiss Me Kill Me",
+          "role": "Lead",
+          "detail": "Dir. Enyi Zhu"
+        },
+        {
+          "title": "Heiress’s Ballet Revenge",
+          "role": "Lead",
+          "detail": "Dir. Dom Cutrupi"
+        },
+        {
+          "title": "OTS with My Gynecologist",
+          "role": "Lead",
+          "detail": "Dir. Austin Herring"
+        },
+        {
+          "title": "My Heart Dies From Home",
+          "role": "Lead",
+          "detail": "Dir. Shu Zhu"
+        },
+        {
+          "title": "Obsessed with CEO Donor",
+          "role": "Lead",
+          "detail": "Dir. Eric Zhang"
+        },
+        {
+          "title": "My Substitute Lover",
+          "role": "Supporting lead",
+          "detail": "Dir. Sijing Yang"
+        },
+        {
+          "title": "Go Live and Get My Daughter Home",
+          "role": "Supporting lead",
+          "detail": "Dir. Fei Yu"
+        },
+        {
+          "title": "The Secret She Raised",
+          "role": "Supporting lead",
+          "detail": "Dir. Vivian Ip"
+        },
+        {
+          "title": "The Comeback Play",
+          "role": "Supporting lead",
+          "detail": "Dir. Mooji Liu"
+        },
+        {
+          "title": "Alpha Queen Rising",
+          "role": "Supporting lead",
+          "detail": "Dir. Shu Zhu"
+        },
+        {
+          "title": "The Alpha’s Heiress Is a Maid",
+          "role": "Supporting lead",
+          "detail": "Dir. Eric Zhang"
+        },
+        {
+          "title": "Weapons! Women! Wild West!",
+          "role": "Supporting",
+          "detail": "Dir. Alan Pat"
+        },
+        {
+          "title": "Love at 50: From Janitor to Billionaire’s Wife",
+          "role": "Supporting",
+          "detail": "Dir. Dom Cutrupi"
+        }
+      ]
+    },
+    {
+      "heading": "Theatre",
+      "rows": [
+        {
+          "title": "A Slight Ache",
+          "role": "Lead",
+          "detail": "Dir. Mike McLaughlin"
+        }
+      ]
+    }
+  ]
+}

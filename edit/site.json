@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "slots": [
+    {
+      "id": "photo-1",
+      "label": "Gallery photo 1",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        400,
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-2",
+      "label": "Gallery photo 2",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        400,
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-3",
+      "label": "Gallery photo 3",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        400,
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-4",
+      "label": "Gallery photo 4",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        400,
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-5",
+      "label": "Gallery photo 5",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        400,
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-6",
+      "label": "Gallery photo 6",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        400,
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-7",
+      "label": "Gallery photo 7",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        400,
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-8",
+      "label": "Gallery photo 8",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        400,
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-9",
+      "label": "Gallery photo 9",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        400,
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-10",
+      "label": "Gallery photo 10",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        400,
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-11",
+      "label": "Gallery photo 11",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        400,
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-12",
+      "label": "Gallery photo 12",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        400,
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "reel-demo",
+      "label": "Demo reel",
+      "kind": "video",
+      "orientation": "landscape",
+      "variants": [],
+      "captions": []
+    }
+  ],
+  "credits": {
+    "fields": [
+      {
+        "id": "title",
+        "label": "Title"
+      },
+      {
+        "id": "role",
+        "label": "Role type"
+      },
+      {
+        "id": "detail",
+        "label": "Director (Dir. Name)"
+      }
+    ],
+    "heading": "<h3>{heading}</h3>",
+    "row": "<div class=\"credit\"><b>{title}</b><i>{role}{#detail} &middot; {detail}{/detail}</i></div>",
+    "group": "<div class=\"credit-keep\">{heading}{first}</div>{rest}",
+    "columns": null,
+    "column": null,
+    "joiner": "\n        "
+  }
+}

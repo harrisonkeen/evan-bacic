@@ -314,20 +314,20 @@
     <div class="wrap reel-body">
       <div class="ed-left">
         <div class="ed-rule"></div>
-        <p class="ed-kick">Demo reel &middot; 3:57</p>
+        <p class="ed-kick">Demo reel &middot; <span data-edit-dur="reel-demo">3:57</span></p>
         <h3>The world&rsquo;s number one vertical drama of 2025</h3>
         <p>as the lead of <em>Mafia&rsquo;s Tender Torture</em></p>
       </div>
       <div class="reel-frame">
         <div class="reel-video">
-          <video id="player" playsinline preload="none" disablepictureinpicture
+          <video id="player" data-edit="reel-demo" playsinline preload="none" disablepictureinpicture
                  poster="assets/video/demo-poster.jpg"
                  src="assets/video/EvanBacic_DEMO.mp4"></video>
           <button class="reel-start" type="button" aria-label="Play demo reel"><span><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0 L10 6 L0 12 Z" fill="currentColor"/></svg></span></button>
           <div class="hud">
             <button class="hud-play" type="button" aria-label="Play or pause"><svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5 L14 8 L3 14.5 Z" fill="currentColor"/></svg><svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5h3.5v13H3zM9.5 1.5H13v13H9.5z" fill="currentColor"/></svg></button>
             <input class="hud-seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Seek">
-            <span class="hud-time">0:00 / 3:57</span>
+            <span class="hud-time">0:00 / <span data-edit-dur="reel-demo">3:57</span></span>
             <button class="hud-mute" type="button" aria-label="Mute or unmute"><svg class="i-sound" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 5.5h3L8.5 2v12L4 10.5H1z" fill="currentColor"/><path d="M11 5a4 4 0 0 1 0 6M13 3a7 7 0 0 1 0 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="i-muted" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 5.5h3L8.5 2v12L4 10.5H1z" fill="currentColor"/><path d="M11 5.5l4 5M15 5.5l-4 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
             <button class="hud-fs" type="button" aria-label="Full screen"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 5.5v-4h4M10.5 1.5h4v4M14.5 10.5v4h-4M5.5 14.5h-4v-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
           </div>
@@ -346,18 +346,18 @@
     <div class="wrap">
       <div class="sec-head"><h2 class="display" id="photos-title">Photos</h2></div>
       <div class="gallery">
-        <button><img srcset="assets/photos/glasses-suit-400.webp 400w, assets/photos/glasses-suit-800.webp 800w, assets/photos/glasses-suit.webp 1000w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/glasses-suit.webp" alt="Smiling headshot in glasses, suit and tie" loading="lazy" decoding="async" width="1000" height="1361"></button>
-        <button><img srcset="assets/photos/pinstripe-400.webp 400w, assets/photos/pinstripe-800.webp 800w, assets/photos/pinstripe.webp 1000w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/pinstripe.webp" alt="Portrait in a pinstripe suit and paisley tie" loading="lazy" decoding="async" width="1000" height="1176"></button>
-        <button><img srcset="assets/photos/charcoal-suit-400.webp 400w, assets/photos/charcoal-suit-800.webp 800w, assets/photos/charcoal-suit.webp 1000w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/charcoal-suit.webp" alt="Three-quarter shot in a charcoal suit, hands in pockets" loading="lazy" decoding="async" width="1000" height="1371"></button>
-        <button><img srcset="assets/photos/grey-blazer-400.webp 400w, assets/photos/grey-blazer-800.webp 800w, assets/photos/grey-blazer.webp 960w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/grey-blazer.webp" alt="Headshot in a grey blazer on teal" loading="lazy" decoding="async" width="960" height="1440"></button>
-        <button><img srcset="assets/photos/black-suit-cuff-400.webp 400w, assets/photos/black-suit-cuff-800.webp 800w, assets/photos/black-suit-cuff.webp 1000w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/black-suit-cuff.webp" alt="Black suit, adjusting a cuff" loading="lazy" decoding="async" width="1000" height="1402"></button>
-        <button><img srcset="assets/photos/curls-smile-400.webp 400w, assets/photos/curls-smile-800.webp 800w, assets/photos/curls-smile.webp 980w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/curls-smile.webp" alt="Smiling headshot with curls, brown tee" loading="lazy" decoding="async" width="980" height="1440"></button>
-        <button><img srcset="assets/photos/floral-shirt-400.webp 400w, assets/photos/floral-shirt-800.webp 800w, assets/photos/floral-shirt.webp 1000w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/floral-shirt.webp" alt="Floral shirt in front of red flowers" loading="lazy" decoding="async" width="1000" height="1250"></button>
-        <button><img srcset="assets/photos/olive-tee-400.webp 400w, assets/photos/olive-tee-800.webp 800w, assets/photos/olive-tee.webp 1000w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/olive-tee.webp" alt="Smiling headshot in an olive tee on dusty rose" loading="lazy" decoding="async" width="1000" height="1419"></button>
-        <button><img srcset="assets/photos/blue-polo-400.webp 400w, assets/photos/blue-polo-800.webp 800w, assets/photos/blue-polo.webp 1000w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/blue-polo.webp" alt="Arms crossed in a blue polo" loading="lazy" decoding="async" width="1000" height="1250"></button>
-        <button><img srcset="assets/photos/curls-navy-400.webp 400w, assets/photos/curls-navy.webp 643w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/curls-navy.webp" alt="Smiling headshot with curls on deep red" loading="lazy" decoding="async" width="643" height="972"></button>
-        <button><img srcset="assets/photos/black-tank-400.webp 400w, assets/photos/black-tank-800.webp 800w, assets/photos/black-tank.webp 993w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/black-tank.webp" alt="Black tank top by a window" loading="lazy" decoding="async" width="993" height="1440"></button>
-        <button><img srcset="assets/photos/lakeside-400.webp 400w, assets/photos/lakeside.webp 844w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/lakeside.webp" alt="Shirtless by the lake" loading="lazy" decoding="async" width="844" height="1500"></button>
+        <button><img data-edit="photo-1" srcset="assets/photos/glasses-suit-400.webp 400w, assets/photos/glasses-suit-800.webp 800w, assets/photos/glasses-suit.webp 1000w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/glasses-suit.webp" alt="Smiling headshot in glasses, suit and tie" loading="lazy" decoding="async" width="1000" height="1361"></button>
+        <button><img data-edit="photo-2" srcset="assets/photos/pinstripe-400.webp 400w, assets/photos/pinstripe-800.webp 800w, assets/photos/pinstripe.webp 1000w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/pinstripe.webp" alt="Portrait in a pinstripe suit and paisley tie" loading="lazy" decoding="async" width="1000" height="1176"></button>
+        <button><img data-edit="photo-3" srcset="assets/photos/charcoal-suit-400.webp 400w, assets/photos/charcoal-suit-800.webp 800w, assets/photos/charcoal-suit.webp 1000w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/charcoal-suit.webp" alt="Three-quarter shot in a charcoal suit, hands in pockets" loading="lazy" decoding="async" width="1000" height="1371"></button>
+        <button><img data-edit="photo-4" srcset="assets/photos/grey-blazer-400.webp 400w, assets/photos/grey-blazer-800.webp 800w, assets/photos/grey-blazer.webp 960w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/grey-blazer.webp" alt="Headshot in a grey blazer on teal" loading="lazy" decoding="async" width="960" height="1440"></button>
+        <button><img data-edit="photo-5" srcset="assets/photos/black-suit-cuff-400.webp 400w, assets/photos/black-suit-cuff-800.webp 800w, assets/photos/black-suit-cuff.webp 1000w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/black-suit-cuff.webp" alt="Black suit, adjusting a cuff" loading="lazy" decoding="async" width="1000" height="1402"></button>
+        <button><img data-edit="photo-6" srcset="assets/photos/curls-smile-400.webp 400w, assets/photos/curls-smile-800.webp 800w, assets/photos/curls-smile.webp 980w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/curls-smile.webp" alt="Smiling headshot with curls, brown tee" loading="lazy" decoding="async" width="980" height="1440"></button>
+        <button><img data-edit="photo-7" srcset="assets/photos/floral-shirt-400.webp 400w, assets/photos/floral-shirt-800.webp 800w, assets/photos/floral-shirt.webp 1000w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/floral-shirt.webp" alt="Floral shirt in front of red flowers" loading="lazy" decoding="async" width="1000" height="1250"></button>
+        <button><img data-edit="photo-8" srcset="assets/photos/olive-tee-400.webp 400w, assets/photos/olive-tee-800.webp 800w, assets/photos/olive-tee.webp 1000w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/olive-tee.webp" alt="Smiling headshot in an olive tee on dusty rose" loading="lazy" decoding="async" width="1000" height="1419"></button>
+        <button><img data-edit="photo-9" srcset="assets/photos/blue-polo-400.webp 400w, assets/photos/blue-polo-800.webp 800w, assets/photos/blue-polo.webp 1000w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/blue-polo.webp" alt="Arms crossed in a blue polo" loading="lazy" decoding="async" width="1000" height="1250"></button>
+        <button><img data-edit="photo-10" srcset="assets/photos/curls-navy-400.webp 400w, assets/photos/curls-navy.webp 643w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/curls-navy.webp" alt="Smiling headshot with curls on deep red" loading="lazy" decoding="async" width="643" height="972"></button>
+        <button><img data-edit="photo-11" srcset="assets/photos/black-tank-400.webp 400w, assets/photos/black-tank-800.webp 800w, assets/photos/black-tank.webp 993w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/black-tank.webp" alt="Black tank top by a window" loading="lazy" decoding="async" width="993" height="1440"></button>
+        <button><img data-edit="photo-12" srcset="assets/photos/lakeside-400.webp 400w, assets/photos/lakeside.webp 844w" sizes="(max-width: 760px) 47vw, 314px" src="assets/photos/lakeside.webp" alt="Shirtless by the lake" loading="lazy" decoding="async" width="844" height="1500"></button>
       </div>
       <div class="strip-ctrl">
         <button type="button" class="strip-prev" aria-label="Previous photos">‹</button>
@@ -371,14 +371,14 @@
   <section class="credits-sec" id="credits" aria-labelledby="credits-title">
     <div class="wrap">
       <div class="sec-head"><h2 class="display" id="credits-title">Credits</h2></div>
-      <div class="credits">
+      <div class="credits" data-edit-credits>
         <div class="credit-keep"><h3>Vertical drama</h3><div class="credit"><b>The Island Club</b><i>Lead &middot; Dir. Sid Zanforlin</i></div></div>
-        <div class="credit"><b>Mafia&rsquo;s Tender Torture</b><i>Lead &middot; Dir. Dom Cutrupi</i></div>
-        <div class="credit"><b>Mafia&rsquo;s Love Left Me No Way Out</b><i>Lead &middot; Dir. Dom Cutrupi</i></div>
+        <div class="credit"><b>Mafia’s Tender Torture</b><i>Lead &middot; Dir. Dom Cutrupi</i></div>
+        <div class="credit"><b>Mafia’s Love Left Me No Way Out</b><i>Lead &middot; Dir. Dom Cutrupi</i></div>
         <div class="credit"><b>Desires in Fire</b><i>Lead &middot; Dir. Shu Zhu</i></div>
         <div class="credit"><b>Forbidden Fragrance</b><i>Lead &middot; Dir. Ofir Lobel</i></div>
         <div class="credit"><b>An Heir Between Us</b><i>Lead &middot; Dir. Vivian Ip</i></div>
-        <div class="credit"><b>Mafia&rsquo;s Forbidden Catch</b><i>Lead &middot; Dir. Julia Ponce Diaz</i></div>
+        <div class="credit"><b>Mafia’s Forbidden Catch</b><i>Lead &middot; Dir. Julia Ponce Diaz</i></div>
         <div class="credit"><b>Crashing Into My Magnate Ex</b><i>Lead &middot; Dir. Dom Cutrupi</i></div>
         <div class="credit"><b>Revenge of the Wedding Planner</b><i>Lead &middot; Dir. Antonio Cordero</i></div>
         <div class="credit"><b>My Contract Lover</b><i>Lead &middot; Dir. Annie Liu</i></div>
@@ -390,18 +390,18 @@
         <div class="credit"><b>After I Gave Lost Billionaire Mouth-to-Mouth</b><i>Lead &middot; Dir. Hugh Hua</i></div>
         <div class="credit"><b>100 Goodbyes, Never Turning Back</b><i>Lead &middot; Dir. Leomax He</i></div>
         <div class="credit"><b>Destined to Rise: The Day I Fought for Love</b><i>Lead &middot; Dir. Dom Cutrupi</i></div>
-        <div class="credit"><b>Fake Married to My Baby&rsquo;s Daddy</b><i>Lead &middot; Dir. Dom Cutrupi</i></div>
+        <div class="credit"><b>Fake Married to My Baby’s Daddy</b><i>Lead &middot; Dir. Dom Cutrupi</i></div>
         <div class="credit"><b>This Time I Choose Myself</b><i>Lead &middot; Dir. Samantha MacAdam</i></div>
         <div class="credit"><b>Trapped Into Your Toxic Love</b><i>Lead &middot; Dir. Dom Cutrupi</i></div>
-        <div class="credit"><b>Married My Twin Sister&rsquo;s Rich Fianc&eacute;</b><i>Lead &middot; Dir. Leomax He</i></div>
+        <div class="credit"><b>Married My Twin Sister’s Rich Fiancé</b><i>Lead &middot; Dir. Leomax He</i></div>
         <div class="credit"><b>The Oscar Winner Is My Ex</b><i>Lead &middot; Dir. Sonja Choi</i></div>
-        <div class="credit"><b>The Secretary&rsquo;s Secret</b><i>Lead &middot; Dir. Eric Zhang</i></div>
+        <div class="credit"><b>The Secretary’s Secret</b><i>Lead &middot; Dir. Eric Zhang</i></div>
         <div class="credit"><b>She Is Not Your Wife: Love Actually All Around</b><i>Lead &middot; Dir. Sonja Choi</i></div>
         <div class="credit"><b>The Office Pushover Is the Real Heiress</b><i>Lead &middot; Dir. Amy Yao</i></div>
         <div class="credit"><b>My Poor Ex-Wife</b><i>Lead &middot; Dir. Dom Cutrupi</i></div>
         <div class="credit"><b>Angel Girl and Her Demon Knight</b><i>Lead &middot; Dir. Eric Zhang</i></div>
         <div class="credit"><b>Kiss Me Kill Me</b><i>Lead &middot; Dir. Enyi Zhu</i></div>
-        <div class="credit"><b>Heiress&rsquo;s Ballet Revenge</b><i>Lead &middot; Dir. Dom Cutrupi</i></div>
+        <div class="credit"><b>Heiress’s Ballet Revenge</b><i>Lead &middot; Dir. Dom Cutrupi</i></div>
         <div class="credit"><b>OTS with My Gynecologist</b><i>Lead &middot; Dir. Austin Herring</i></div>
         <div class="credit"><b>My Heart Dies From Home</b><i>Lead &middot; Dir. Shu Zhu</i></div>
         <div class="credit"><b>Obsessed with CEO Donor</b><i>Lead &middot; Dir. Eric Zhang</i></div>
@@ -410,9 +410,9 @@
         <div class="credit"><b>The Secret She Raised</b><i>Supporting lead &middot; Dir. Vivian Ip</i></div>
         <div class="credit"><b>The Comeback Play</b><i>Supporting lead &middot; Dir. Mooji Liu</i></div>
         <div class="credit"><b>Alpha Queen Rising</b><i>Supporting lead &middot; Dir. Shu Zhu</i></div>
-        <div class="credit"><b>The Alpha&rsquo;s Heiress Is a Maid</b><i>Supporting lead &middot; Dir. Eric Zhang</i></div>
+        <div class="credit"><b>The Alpha’s Heiress Is a Maid</b><i>Supporting lead &middot; Dir. Eric Zhang</i></div>
         <div class="credit"><b>Weapons! Women! Wild West!</b><i>Supporting &middot; Dir. Alan Pat</i></div>
-        <div class="credit"><b>Love at 50: From Janitor to Billionaire&rsquo;s Wife</b><i>Supporting &middot; Dir. Dom Cutrupi</i></div>
+        <div class="credit"><b>Love at 50: From Janitor to Billionaire’s Wife</b><i>Supporting &middot; Dir. Dom Cutrupi</i></div>
         <div class="credit-keep"><h3>Theatre</h3><div class="credit"><b>A Slight Ache</b><i>Lead &middot; Dir. Mike McLaughlin</i></div></div>
       </div>
     </div>
